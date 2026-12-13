@@ -1,0 +1,122 @@
+.founder {
+    width:50%;
+    height:200px;
+    margin: auto;
+}
+.founder img{
+    width: 100%;height:100%;
+}
+.profileStyle {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap:40px;
+    /* margin: 1.5rem; */
+}
+.snip {
+    background: #fff7f7;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 14px 28px, rgba(0, 0, 0, 0.22) 0px 10px 10px;
+    color: rgb(0, 0, 0);
+    font-family: Raleway, Arial, sans-serif;
+    /* margin: 10px; */
+    max-width: 500px;
+    min-width: 330px;
+    overflow: hidden;
+    position: relative;
+    width: 100%;
+}
+.snip img{
+    width:45%;
+    height:320px;
+}
+.snip .intro1{
+    width:53%;
+    padding:20px 10px;
+    vertical-align: top;
+    display: inline-block;
+    text-align: right;
+    color:rgb(80, 78, 78);
+
+}
+.intro1 p {
+     font-size: 20px;
+     text-transform: uppercase;
+    }
+    .intro1 span{
+        font-weight: 600;
+    }
+    .founder_title {
+     font-size: 16px;
+    }   
+    .founder_title div a {
+        font-size: 30px;
+        margin: 5px;
+    }
+
+    #splMem {
+        color: #763fb0;
+        font-family: Times New Roman, Times, serif;
+        font-size: 29px;
+        
+        font-variant: small-caps;
+        font-weight: 700;
+        letter-spacing: .4px;
+        text-decoration: overline solid #444;
+        text-transform: capitalize;
+        word-spacing: .4px;
+    }
+    .memCard {
+        background-color: #fff;
+        box-shadow: 0 1px 4px #1b040429, 0 0 0 3px #333;
+        color: #2b2b2b;
+        display: inline-block;
+        font-family: Lato, Arial, sans-serif;
+        font-size: 16px;
+        margin: 10px;
+        max-width: 320px;
+        min-width: 300px;
+        width:100%;
+        position: relative;
+        border-radius: 20px;
+        padding:30px 5px;
+    }
+    .memCard .profile-image {
+        /* border :2px solid red; */
+        width:150px;
+        margin:auto;
+        border-radius: 20px;
+        overflow: hidden;
+    }
+    .memCard figcaption {
+        padding: 5% 5%;
+    }
+    .memCard h4, .memCard h5 {
+        font-weight: 300;
+        text-transform: uppercase;
+    }
+    .memCard h5 {
+        color: #888;
+        letter-spacing: 1px;
+        margin: 0;
+    }
+    @media screen  and (max-width:800px){
+        .founder {
+            width:100%;
+            height:100%;
+        }
+        .snip .intro1{
+            padding:10px 5px;
+        }
+        .intro1 p {
+            font-size: 17px;
+        }
+        .snip img{
+            height:auto;
+        }
+        .founder_title {
+            font-size: 15px;
+           }   
+           .founder_title div a {
+               margin: 3px;
+           }
+    }

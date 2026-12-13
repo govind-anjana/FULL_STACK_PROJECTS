@@ -1,0 +1,55 @@
+.navbar span{
+    color:red;
+    text-transform: capitalize;
+    font-size:30px;
+    text-align: center;
+}
+.navbar img{
+    width: 70px;
+    height:70px;
+    background-size:cover;
+}
+.contact {
+    width:60%;
+    margin:auto;
+    /* margin-left:20%; */
+    border-radius: 20px;
+    /* border:2px solid red; */
+    overflow: hidden;
+    transition: 0.9s;;
+      
+}
+.contact:hover{
+    transform: scale(1.04);
+}
+.contact img{
+    width: 100%;
+    height:100%;
+    background-size: cover;
+}
+.card1 label{
+    font-size: 18px;
+    margin-bottom:.3rem;
+    font-weight:500
+}
+.card1 input[type="text"], textarea{
+    width:100%;
+    padding:3px 9px;
+    font-size: 17px;
+    outline: none;
+    border:2px solid rgb(222, 226, 230);
+    border-radius: 10px;;
+    box-shadow: rgba(0, 0, 0, 0) 0px 0px 0px 0px;
+    margin-bottom:.8rem;
+}
+.card1 input[type="text"]:focus, textarea:focus{
+    border-color: rgb(255, 193, 7);
+    box-shadow: rgb(255,193,7) 0px 0px 5px;
+
+}
+@media screen and (max-width:900px)  {
+
+   .contact {
+    width:100%;
+   } 
+}

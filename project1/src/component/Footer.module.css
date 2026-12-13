@@ -1,0 +1,40 @@
+.footerWork h3 {
+  color: #4267b0; 
+  margin: 0px;; 
+  /* border:2px solid red; */
+}
+.footerWork span {
+  width:40% ;
+  display: block;
+ 
+  border-top:3px solid blue;
+}
+.social {
+    gap:8px;
+}
+.social button {
+  width: 50px;
+  height: 50px;
+  border: 0px;
+  font-size: 20px;
+  text-align: center;
+  color:white;
+  vertical-align: center;
+  background-color: #2e333d;
+  border-radius: 50%;
+}
+.social button:hover{
+    background-color:black;
+}
+.content a {
+  font-weight:600;
+    color:white;
+    text-decoration: none;
+    display: block;
+    line-height: 3.20;
+    /* text-align: center; */
+}
+.content a:hover{
+  transition: 0.5s;;
+    color:black;
+}

@@ -1,0 +1,34 @@
+.member {
+    display: flex;          /* Required for flex-wrap to work */
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center; /* Ensures items are centered in the container */
+  }
+  
+  .member .card_content {
+    width: 280px;
+    box-shadow: 0px 0px 5px silver;
+    border-radius: 20px;
+    
+  }
+  
+  .member img {
+    width: 100%;
+    height: 200px;
+    background-size: cover;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 30px 60px -12px inset, rgba(0, 0, 0, 0.3) 0px 18px 36px -18px inset;
+    object-fit: contain;
+    object-position: center top;
+    border-radius: 20px 20px 0 0;
+  }
+  
+  .member p {
+    margin-top: 8px;
+    word-wrap: break-word;
+    white-space: normal;
+    font-size: 20px;
+    padding: 0 20px;      
+    font-weight: bold;
+    color: #30475e;
+  }
+  

@@ -1,0 +1,24 @@
+ .box{
+    background: linear-gradient(to right, rgb(5, 12, 18), rgb(18, 35, 45));
+     padding: 20px;
+      box-shadow: rgba(0, 0, 0, 0.15) 1.95px 1.95px 2.6px; border-radius: 15px;
+       opacity: 1;
+        /* will-change: opacity, transform;  */
+        transform: none;
+}
+.box img{
+    width:100%;
+    height:auto;
+    border-radius: 10px;;
+}
+.boxnames ul{
+    list-style-type: none;
+     padding: 0px;
+}
+.boxnames ul li{
+    color: rgb(255, 255, 255);
+     margin: 10px 0px;
+}
+.boxnames ul li span {
+    font-weight: bold;
+}

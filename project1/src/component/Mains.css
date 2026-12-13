@@ -1,0 +1,27 @@
+.carousel-container {
+    position: relative;
+  }
+  
+  .carousel-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 10;
+    opacity: 0.8;
+  }
+  
+  .next-btn {
+    right: 15px;
+  }
+  
+  .prev-btn {
+    left: 15px;
+  }
+  
+  @media (max-width: 768px) {
+    .carousel-btn {
+      padding: 6px 12px;
+      font-size: 14px;
+    }
+  }
+  

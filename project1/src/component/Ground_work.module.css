@@ -1,0 +1,36 @@
+.heading{
+    /* font-weight: bolder; */
+    color: rgb(240, 84, 84);
+    font-family: fantasy;
+    font-size: 2.3em;
+    opacity: 1;
+    font-weight: 500;
+    line-height: 1.9;
+    text-shadow: 1px 1px 1px #000;
+}
+.card{
+    gap:25px;
+}
+.card div{
+    width:230px;
+    height:230px;
+    overflow: hidden;
+    cursor:pointer;
+    border-radius: 10px;;
+    transition: 0.8s;
+}
+.card div img{
+    width:100%;
+    height:100%;
+    background-size:cover;
+    opacity: 1;
+    transition: 0.8s;
+}
+.card div:hover,.card div img:hover{
+    transform: scale(1.10) ;
+    box-shadow: 0 0 25px #fff9;
+}
+/* .card div img:hover{
+    filter: none;
+    
+} */
